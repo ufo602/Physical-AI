@@ -1,0 +1,12 @@
+# Step 1 — 무료 소프트웨어 & 시뮬레이션
+# 설치:  pip install -r requirements.txt
+#
+# 기본 라이브러리 (데이터셋 탐색 + 시각화까지 가능)
+lerobot
+rerun-sdk
+
+# 시뮬레이터에서 정책 평가(04_eval_sim.py)까지 하려면 아래 중 필요한 것을 추가로 설치하세요.
+# (환경에 따라 extras 이름이 다를 수 있어 주석 처리해 둡니다)
+# gym-aloha
+# gym-pusht
+# gym-xarm

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# LeRobot / 데이터 캐시
+outputs/
+data/
+*.mp4
+*.png
+*.jpg
+!docs/**/*.png
+!docs/**/*.jpg
+.cache/
+wandb/
+
+# OS / 에디터
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.idea/
