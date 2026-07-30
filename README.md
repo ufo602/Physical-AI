@@ -58,8 +58,14 @@ python scripts/01_check_install.py
 python scripts/02_explore_dataset.py
 ```
 
-> 📖 **자세한 단계별 실습은 [`docs/step1_guide.md`](docs/step1_guide.md)** 를 보세요.
-> Google Colab으로 하려면 [`docs/colab_step1.md`](docs/colab_step1.md) 를 참고하세요.
+### ☁️ Colab에서 클릭 한 번으로 시작 (설치 필요 없음, 추천)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ufo602/Physical-AI/blob/claude/lerobot-step1-simulation-32viar/notebooks/step1_colab.ipynb)
+
+위 배지를 누르면 [`notebooks/step1_colab.ipynb`](notebooks/step1_colab.ipynb) 가 Colab에서 바로 열립니다.
+런타임 유형을 **T4 GPU**로 바꾼 뒤 셀을 위에서부터 실행하면, 마지막에 **가상 로봇팔이 스스로 큐브를 옮기는 영상**이 나옵니다.
+
+> 📖 자세한 단계별 실습 설명은 [`docs/step1_guide.md`](docs/step1_guide.md), 셀 복사용 안내는 [`docs/colab_step1.md`](docs/colab_step1.md) 를 보세요.
 
 ---
 
